@@ -4,7 +4,7 @@ products.forEach((product) => {
     productsContainer.innerHTML += `
         <article class="product-card">
             <div class="product-image">
-            <a href="single-product-Erisa.html?id=${product.id}">
+            <a href="single-product.html?id=${product.id}">
                         <img src="${product.imgSrc}" alt="${product.tittle}">
             </a>           
             </div>                        

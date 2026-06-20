@@ -12,14 +12,14 @@ categories.forEach(category => {
         container.innerHTML += `
             <article class="product-card">
                 <div class="product-card__image-wrapper">
-                    <a href="single-product-Erisa.html?id=${product.id}">
+                    <a href="single-product.html?id=${product.id}">
                         <img src="${product.imgSrc}" alt="${product.tittle}">
                     </a>
                 </div>
                 <div class="product-card__body">
                     <span class="product-card__category">${product.type}</span>
                     <h3 class="product-card__name">
-                        <a href="single-product-Erisa.html?id=${product.id}" style="text-decoration: none; color: inherit;">
+                        <a href="single-product.html?id=${product.id}" style="text-decoration: none; color: inherit;">
                             ${product.tittle}
                         </a>
                     </h3>

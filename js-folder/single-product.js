@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <div class="related-card-body">
                                 <h3>${relProduct.tittle}</h3>
                                 <p class="price">${relProduct.price.toFixed(2)} €</p>
-                                <a href="single-product-Erisa.html?id=${relProduct.id}" class="btn btn-sm">Shiko Detajet</a>
+                                <a href="single-product.html?id=${relProduct.id}" class="btn btn-sm">Shiko Detajet</a>
                             </div>
                         </article>
                     `;

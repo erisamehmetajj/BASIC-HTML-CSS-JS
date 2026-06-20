@@ -15,9 +15,9 @@ function shtoLinqetMobile() {
 
     // Krijojmë 3 elementet e reja
     var linqet = [
-        { tekst: "Hyr", href: "login-Dior.html" },
-        { tekst: "Profili", href: "profile-Alisa.html" },
-        { tekst: "Shporta", href: "cart-Diori.html" }
+        { tekst: "Hyr", href: "login.html" },
+        { tekst: "Profili", href: "profile.html" },
+        { tekst: "Shporta", href: "cart.html" }
     ];
 
     for (var i = 0; i < linqet.length; i++) {
